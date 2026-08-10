@@ -15,12 +15,12 @@
 
 <br/>
 
-<!-- Hero & Profile Snapshot Card -->
+<!-- Profile Hero Card -->
 <table>
   <tr>
-    <td width="220" align="center" valign="middle">
-      <img src="./assets/profile.jpg" width="180" alt="Adam Zafry Zaharin" />
-      <br/>
+    <td width="200" align="center" valign="middle">
+      <img src="./assets/profile.jpg" width="160" alt="Adam Zafry Zaharin" />
+      <br/><br/>
       <b>Adam Zafry Zaharin</b>
       <br/>
       <sub>CS Student @ USM</sub>
@@ -31,7 +31,7 @@
         I am a <strong>Computer Science Undergraduate</strong> at <strong>Universiti Sains Malaysia (USM)</strong> specializing in <strong>Intelligent Computing, Computer Infrastructure, and System Architecture</strong>.
       </p>
       <p>
-        Beyond software engineering, I am an active student leader serving as <strong>PPSL Induk Logistics Lead</strong> and former <strong>Vice President I of MPDIK</strong>, orchestrating campus-wide operations and student council initiatives.
+        Active student leader serving as <strong>PPSL Induk Logistics Lead</strong> and former <strong>Vice President I of MPDIK</strong>, orchestrating campus-wide operations, council governance, and student initiatives.
       </p>
       <p>
         <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
@@ -49,40 +49,68 @@
   </tr>
 </table>
 
-<br/>
+---
 
-<!-- Simulated Dark CLI Terminal -->
-```zsh
-adam@usm:~$ cat profile.json
-```
+### 💻 Interactive Developer Terminal
+> *Click on the terminal tabs below to execute simulated commands.*
+
+<details open>
+<summary>🔴 🟡 🟢 <b>adam@usm:~$ cat profile.json</b></summary>
+
 ```json
 {
-  "name": "Adam Zafry Zaharin",
-  "status": "CS Undergraduate @ Universiti Sains Malaysia (USM)",
-  "specialization": "Intelligent Computing & Infrastructure",
-  "core_stack": ["C++", "SQL", "Python", "JavaScript", "React.js", "Tailwind CSS"],
-  "leadership": ["PPSL Induk Logistics Lead", "MPDIK Vice President I", "CSS EXCO"],
-  "quote": "Turning coffee and curiosity into working code ☕💻"
+  "developer": "Adam Zafry Zaharin",
+  "university": "Universiti Sains Malaysia (USM)",
+  "degree": "B.Comp.Sc (Hons) in Intelligent Computing",
+  "specialization": [
+    "Intelligent Computing & NLP",
+    "Computer Infrastructure & System Architecture",
+    "Cybersecurity & Scalable Backend Systems"
+  ],
+  "core_technologies": ["C++", "SQL", "Python", "JavaScript", "React.js", "Tailwind CSS"],
+  "leadership_roles": [
+    "Logistics Lead @ PPSL Induk USM",
+    "Vice President I @ MPDIK USM",
+    "EXCO @ Computer Science Society (CSS)"
+  ],
+  "current_status": "Building systems & open to high-impact collaborations 🚀"
 }
 ```
 
+</details>
+
+<details>
+<summary>🔴 🟡 🟢 <b>adam@usm:~$ ./get_stats.sh --summary</b></summary>
+
+```yaml
+system_health:
+  focus: "High-performance software, database normalization & algorithms"
+  c_plus_plus: "Proficient (Memory management, STL, algorithmic problem solving)"
+  sql_databases: "Proficient (Schema design, indexing, query optimization)"
+  python_nlp: "Intermediate (Data tokenization, sentiment metrics, REST APIs)"
+  full_stack: "Intermediate (React SPA architecture, Tailwind CSS, component state)"
+  uptime: "2023 — Present"
+```
+
+</details>
+
 ---
 
-### ⚡ Featured Projects
-> *Click on any project below to toggle architecture, schemas, and implementation highlights.*
+### ⚡ Interactive Projects Showcase
+> *Click on any project card to inspect technical architectures and highlights.*
 
 <details open>
-<summary><b>🌐 EduLink — Student Analytics System</b> <code>Web & Database Systems</code></summary>
+<summary><b>🌐 EduLink — Student Analytics System</b> &nbsp; <img src="https://img.shields.io/badge/Web_%26_Databases-FA5D29?style=flat-square" /></summary>
 
 <br/>
 
-> **Unified academic progress & wellbeing analytics platform** designed with single-page architecture and structured relational SQL schemas.
+> **Unified academic progress & wellbeing analytics platform** designed with a single-page React architecture and structured relational SQL schemas.
 
-- **Stack:** `React.js` `Tailwind CSS` `SQL` `JavaScript`
-- **Key Features:**
+- **Tech Stack:** `React.js` `Tailwind CSS` `SQL` `JavaScript`
+- **Key Highlights:**
   - 📊 Real-time grade trajectory visualizers and student check-in dashboards.
   - 🗄️ Normalized SQL schemas handling student telemetry & counselor feedback.
-  - ⚡ Optimized component state management for seamless navigation across devices.
+  - ⚡ Optimized component state management for seamless cross-device performance.
 - **Repository:** [Portfolio_AdamZafryZaharin](https://github.com/bidi7013/Portfolio_AdamZafryZaharin)
 
 </details>
@@ -90,15 +118,15 @@ adam@usm:~$ cat profile.json
 <br/>
 
 <details>
-<summary><b>⚡ Automated Evaluation & Scoring System</b> <code>Systems & Algorithms</code></summary>
+<summary><b>⚡ Automated Evaluation & Scoring System</b> &nbsp; <img src="https://img.shields.io/badge/Systems_%26_Algorithms-502BD8?style=flat-square" /></summary>
 
 <br/>
 
 > **Automated program scoring and evaluation system** built for live university event management and multi-criteria judge evaluation at USM.
 
-- **Stack:** `C++` `Python` `SQL` `System Design`
-- **Key Features:**
-  - 🏎️ Fast C++ algorithms for real-time score computation across diverse evaluation criteria.
+- **Tech Stack:** `C++` `Python` `SQL` `System Architecture`
+- **Key Highlights:**
+  - 🏎️ High-speed C++ multi-criteria scoring algorithm for live campus events.
   - 🎯 Automated aggregation models eliminating manual calculation delays.
   - 🛡️ Battle-tested for high-stakes campus event scoring reliability.
 
@@ -107,14 +135,14 @@ adam@usm:~$ cat profile.json
 <br/>
 
 <details>
-<summary><b>🤖 Academic Sentiment Processing Engine</b> <code>Intelligent Computing & NLP</code></summary>
+<summary><b>🤖 Academic Sentiment Processing Engine</b> &nbsp; <img src="https://img.shields.io/badge/Intelligent_Computing-00B894?style=flat-square" /></summary>
 
 <br/>
 
 > **Natural Language Processing research utility** for categorizing qualitative course evaluations into structured sentiment metrics.
 
-- **Stack:** `Python` `NLP Pipelines` `SQL` `REST API`
-- **Key Features:**
+- **Tech Stack:** `Python` `NLP Pipelines` `SQL` `REST API`
+- **Key Highlights:**
   - 📑 Tokenization and analytical data models tailored for student feedback datasets.
   - 📈 Automated sentiment scoring calibrated against human analytical baselines.
   - 🔌 Lightweight REST API endpoints for downstream metric integration.
@@ -123,13 +151,13 @@ adam@usm:~$ cat profile.json
 
 ---
 
-### 🛠️ Technical Stack & Skills
+### 🛠️ Technical Toolkit
 
 <div align="center">
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages & Core** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="26" /> |
+| **Languages & Core Systems** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="26" /> |
 | **Web & Frameworks** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" height="26" /> |
 | **Databases & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode,postman&theme=dark" height="26" /> |
 
@@ -138,7 +166,7 @@ adam@usm:~$ cat profile.json
 <br/>
 
 <details>
-<summary><b>🔍 View Detailed Technical Competencies</b></summary>
+<summary><b>🔍 View Detailed Skills & Competencies Breakdown</b></summary>
 
 <br/>
 
@@ -153,9 +181,10 @@ adam@usm:~$ cat profile.json
 ---
 
 ### 🏛️ Leadership & Campus Impact
+> *Executive experience driving student council operations and university-wide logistics.*
 
 <details open>
-<summary><b>🎓 Pembimbing Program Siswa Lestari (PPSL Induk) — Logistics Lead</b> <code>2024 — 2026</code></summary>
+<summary><b>🎓 Pembimbing Program Siswa Lestari (PPSL Induk) — Logistics Lead</b> &nbsp; <code>2024 — 2026</code></summary>
 
 <br/>
 
@@ -168,7 +197,7 @@ adam@usm:~$ cat profile.json
 <br/>
 
 <details>
-<summary><b>🏛️ Majlis Penghuni Desasiswa Indah Kembara (MPDIK) — Vice President I</b> <code>2024 — 2025</code></summary>
+<summary><b>🏛️ Majlis Penghuni Desasiswa Indah Kembara (MPDIK) — Vice President I</b> &nbsp; <code>2024 — 2025</code></summary>
 
 <br/>
 
@@ -181,7 +210,7 @@ adam@usm:~$ cat profile.json
 <br/>
 
 <details>
-<summary><b>💻 Computer Science Society (CSS) & PERKIM USM — EXCO</b> <code>2023 — 2024</code></summary>
+<summary><b>💻 Computer Science Society (CSS) & PERKIM USM — EXCO</b> &nbsp; <code>2023 — 2024</code></summary>
 
 <br/>
 
@@ -192,20 +221,34 @@ adam@usm:~$ cat profile.json
 
 ---
 
-### 🎓 Education Background
+### 🎓 Education Timeline
 
-```
-┌── Universiti Sains Malaysia (USM) ──────────────────────────────────────────┐
-│   Bachelor of Computer Science with Honours (Intelligent Computing)         │
-│   Period: 2023 — Present                                                    │
-├── Kolej MARA Kuala Nerang (KMKN) ───────────────────────────────────────────┤
-│   Foundation in Engineering and Technology • CGPA: 3.98                     │
-│   Period: 2022 — 2023                                                       │
-└── Sekolah Dato' Abdul Razak (SDAR) ─────────────────────────────────────────┘
-    Sijil Pelajaran Malaysia (SPM) • Straight 9A's                            │
-    Period: 2017 — 2021                                                       │
-───────────────────────────────────────────────────────────────────────────────
-```
+<table>
+  <tr>
+    <td width="60" align="center">🏛️</td>
+    <td>
+      <b>Universiti Sains Malaysia (USM)</b> &nbsp; <img src="https://img.shields.io/badge/Undergraduate-FA5D29?style=flat-square" /><br/>
+      <em>Bachelor of Computer Science with Honours (Intelligent Computing)</em><br/>
+      <sub>📅 2023 — Present • Specializing in Intelligent Computing, Infrastructure & Cybersecurity</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="60" align="center">🏫</td>
+    <td>
+      <b>Kolej MARA Kuala Nerang (KMKN)</b> &nbsp; <img src="https://img.shields.io/badge/CGPA-3.98-00B894?style=flat-square" /><br/>
+      <em>Foundation in Engineering and Technology</em><br/>
+      <sub>📅 2022 — 2023 • Pre-University Engineering & Computational Principles</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="60" align="center">🏆</td>
+    <td>
+      <b>Sekolah Dato' Abdul Razak (SDAR)</b> &nbsp; <img src="https://img.shields.io/badge/SPM-9A's-502BD8?style=flat-square" /><br/>
+      <em>Sijil Pelajaran Malaysia (Premier National Residential School)</em><br/>
+      <sub>📅 2017 — 2021 • Straight 9A's Excellence Award</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
