@@ -185,20 +185,6 @@ A natural language processing utility engineered to analyze and quantify thousan
 
 ---
 
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bidi7013&show_icons=true&title_color=FA5D29&icon_color=502BD8&text_color=cbd5e1&bg_color=0b0f19&border_color=1f293d&hide_border=false&count_private=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidi7013&layout=compact&title_color=FA5D29&text_color=cbd5e1&bg_color=0b0f19&border_color=1f293d&hide_border=false" alt="Top Languages" width="46%" />
-</div>
-
-<div align="center">
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bidi7013&theme=dark&background=0b0f19&border=1f293d&stroke=502BD8&ring=FA5D29&fire=FA5D29&currStreakLabel=FA5D29&sideLabels=cbd5e1&dates=94a3b8" alt="Streak Stats" width="95%" />
-</div>
-
----
-
 <div align="center">
 
   <a href="mailto:adamzafryzaharin@gmail.com">
