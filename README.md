@@ -1,58 +1,79 @@
 <div align="center">
 
-  <!-- Minimalist Typewriter Header -->
+  <!-- Animated Minimalist Typewriter Header -->
   <a href="https://github.com/bidi7013">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&pause=1200&color=FA5D29&center=true&vCenter=true&width=620&height=60&lines=Hi%2C+I'm+Adam+Zafry+Zaharin;Intelligent+Computing+%26+Systems;CS+Undergrad+%40+USM;Building+Scalable+Software+Architectures" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&pause=1200&color=FA5D29&center=true&vCenter=true&width=620&height=55&lines=Hi%2C+I'm+Adam+Zafry+Zaharin;Intelligent+Computing+%26+Systems;CS+Undergrad+%40+USM;Building+Scalable+Software+Architectures" alt="Typing SVG" />
   </a>
 
-  <p align="center">
-    <code>Software Developer</code> • <code>System Architecture</code> • <code>Cybersecurity</code>
-  </p>
-
-  <!-- Clean Minimalist Social Pills -->
-  <p align="center">
-    <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:adamzafryzaharin@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/bidi7013/Portfolio_AdamZafryZaharin">
-      <img src="https://img.shields.io/badge/Portfolio_Source-FA5D29?style=flat&logo=react&logoColor=white" alt="Portfolio" />
-    </a>
-    <img src="https://img.shields.io/badge/USM-Penang%2C%20MY-502BD8?style=flat&logo=google-maps&logoColor=white" alt="Location" />
+  <p>
+    <img src="https://img.shields.io/badge/⚡_Intelligent_Computing-FA5D29?style=flat-square" alt="Intelligent Computing" />
+    <img src="https://img.shields.io/badge/🛡️_Computer_Infrastructure-502BD8?style=flat-square" alt="Computer Infrastructure" />
+    <img src="https://img.shields.io/badge/🎓_USM_CS_Honours-00B894?style=flat-square" alt="USM CS" />
   </p>
 
 </div>
 
 <br/>
 
-<!-- Interactive Dark Terminal Window -->
+<!-- Hero & Profile Snapshot Card -->
+<table>
+  <tr>
+    <td width="220" align="center" valign="middle">
+      <img src="./assets/profile.jpg" width="180" alt="Adam Zafry Zaharin" />
+      <br/>
+      <b>Adam Zafry Zaharin</b>
+      <br/>
+      <sub>CS Student @ USM</sub>
+    </td>
+    <td valign="top">
+      <h3>👨‍💻 About Me</h3>
+      <p>
+        I am a <strong>Computer Science Undergraduate</strong> at <strong>Universiti Sains Malaysia (USM)</strong> specializing in <strong>Intelligent Computing, Computer Infrastructure, and System Architecture</strong>.
+      </p>
+      <p>
+        Beyond software engineering, I am an active student leader serving as <strong>PPSL Induk Logistics Lead</strong> and former <strong>Vice President I of MPDIK</strong>, orchestrating campus-wide operations and student council initiatives.
+      </p>
+      <p>
+        <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
+          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>
+        <a href="mailto:adamzafryzaharin@gmail.com">
+          <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+        </a>
+        <a href="https://github.com/bidi7013/Portfolio_AdamZafryZaharin">
+          <img src="https://img.shields.io/badge/Portfolio_Repo-FA5D29?style=flat-square&logo=github&logoColor=white" alt="Portfolio" />
+        </a>
+        <img src="https://img.shields.io/badge/Location-Malaysia-502BD8?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- Simulated Dark CLI Terminal -->
 ```zsh
 adam@usm:~$ cat profile.json
 ```
 ```json
 {
   "name": "Adam Zafry Zaharin",
-  "status": "Undergraduate @ Universiti Sains Malaysia (USM)",
-  "major": "Bachelor of Computer Science (Hons) in Intelligent Computing",
-  "domains": [
-    "Intelligent Computing & NLP",
-    "Computer Infrastructure & System Design",
-    "Cybersecurity & Scalable Backends"
-  ],
+  "status": "CS Undergraduate @ Universiti Sains Malaysia (USM)",
+  "specialization": "Intelligent Computing & Infrastructure",
   "core_stack": ["C++", "SQL", "Python", "JavaScript", "React.js", "Tailwind CSS"],
+  "leadership": ["PPSL Induk Logistics Lead", "MPDIK Vice President I", "CSS EXCO"],
   "quote": "Turning coffee and curiosity into working code ☕💻"
 }
 ```
 
 ---
 
-### ⚡ Interactive Projects Showcase
-> *Click on any project below to toggle technical architecture and highlights.*
+### ⚡ Featured Projects
+> *Click on any project below to toggle architecture, schemas, and implementation highlights.*
 
 <details open>
 <summary><b>🌐 EduLink — Student Analytics System</b> <code>Web & Database Systems</code></summary>
+
 <br/>
 
 > **Unified academic progress & wellbeing analytics platform** designed with single-page architecture and structured relational SQL schemas.
@@ -66,8 +87,11 @@ adam@usm:~$ cat profile.json
 
 </details>
 
+<br/>
+
 <details>
 <summary><b>⚡ Automated Evaluation & Scoring System</b> <code>Systems & Algorithms</code></summary>
+
 <br/>
 
 > **Automated program scoring and evaluation system** built for live university event management and multi-criteria judge evaluation at USM.
@@ -80,8 +104,11 @@ adam@usm:~$ cat profile.json
 
 </details>
 
+<br/>
+
 <details>
 <summary><b>🤖 Academic Sentiment Processing Engine</b> <code>Intelligent Computing & NLP</code></summary>
+
 <br/>
 
 > **Natural Language Processing research utility** for categorizing qualitative course evaluations into structured sentiment metrics.
@@ -96,20 +123,23 @@ adam@usm:~$ cat profile.json
 
 ---
 
-### 🛠️ Tech Stack & Capabilities
+### 🛠️ Technical Stack & Skills
 
 <div align="center">
 
-| Domain | Technologies & Frameworks |
+| Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages & Core** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="28" /> |
-| **Frameworks & UI** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" height="28" /> |
-| **Database & Tools** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode,postman&theme=dark" height="28" /> |
+| **Languages & Core** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="26" /> |
+| **Web & Frameworks** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" height="26" /> |
+| **Databases & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode,postman&theme=dark" height="26" /> |
 
 </div>
 
+<br/>
+
 <details>
-<summary><b>🔍 View Detailed Skills Matrix</b></summary>
+<summary><b>🔍 View Detailed Technical Competencies</b></summary>
+
 <br/>
 
 - **C++:** Proficient in algorithms, data structures, and memory-safe design.
@@ -123,10 +153,10 @@ adam@usm:~$ cat profile.json
 ---
 
 ### 🏛️ Leadership & Campus Impact
-> *Executive experience driving large-scale student council operations and university logistics.*
 
 <details open>
 <summary><b>🎓 Pembimbing Program Siswa Lestari (PPSL Induk) — Logistics Lead</b> <code>2024 — 2026</code></summary>
+
 <br/>
 
 - Appointed as **Logistics Lead** for *Mingguan Siswa Lestari (MSL)* orientation across USM.
@@ -135,8 +165,11 @@ adam@usm:~$ cat profile.json
 
 </details>
 
+<br/>
+
 <details>
 <summary><b>🏛️ Majlis Penghuni Desasiswa Indah Kembara (MPDIK) — Vice President I</b> <code>2024 — 2025</code></summary>
+
 <br/>
 
 - Led strategic council planning, operational workflows, and student welfare initiatives.
@@ -145,8 +178,11 @@ adam@usm:~$ cat profile.json
 
 </details>
 
+<br/>
+
 <details>
 <summary><b>💻 Computer Science Society (CSS) & PERKIM USM — EXCO</b> <code>2023 — 2024</code></summary>
+
 <br/>
 
 - **Community Engagement & Marketing EXCO (CSS):** Spearheaded outreach campaigns boosting student participation in CS society events.
@@ -156,13 +192,13 @@ adam@usm:~$ cat profile.json
 
 ---
 
-### 🎓 Education & Credentials
+### 🎓 Education Background
 
 ```
 ┌── Universiti Sains Malaysia (USM) ──────────────────────────────────────────┐
 │   Bachelor of Computer Science with Honours (Intelligent Computing)         │
 │   Period: 2023 — Present                                                    │
-└── Kolej MARA Kuala Nerang (KMKN) ───────────────────────────────────────────┘
+├── Kolej MARA Kuala Nerang (KMKN) ───────────────────────────────────────────┤
 │   Foundation in Engineering and Technology • CGPA: 3.98                     │
 │   Period: 2022 — 2023                                                       │
 └── Sekolah Dato' Abdul Razak (SDAR) ─────────────────────────────────────────┘
@@ -177,7 +213,7 @@ adam@usm:~$ cat profile.json
 
 <div align="center">
   <!-- Minimalist Dark Mode Cards with Flame Accent #FA5D29 -->
-  <img src="https://github-readme-stats.vercel.app/api?username=bidi7013&show_icons=true&title_color=FA5D29&icon_color=502BD8&text_color=cbd5e1&bg_color=0b0f19&border_color=1f293d&hide_border=false&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bidi7013&show_icons=true&title_color=FA5D29&icon_color=502BD8&text_color=cbd5e1&bg_color=0b0f19&border_color=1f293d&hide_border=false&count_private=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidi7013&layout=compact&title_color=FA5D29&text_color=cbd5e1&bg_color=0b0f19&border_color=1f293d&hide_border=false" alt="Top Languages" width="46%" />
 </div>
 
@@ -191,15 +227,13 @@ adam@usm:~$ cat profile.json
 
 <div align="center">
 
-  ### 📬 Get in Touch
-
-  Have a question or want to collaborate? Feel free to reach out!
+  ### 📬 Connect & Collaborate
 
   <a href="mailto:adamzafryzaharin@gmail.com">
     <img src="https://img.shields.io/badge/Send_Email-FA5D29?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
   <br/><br/>
