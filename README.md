@@ -2,7 +2,7 @@
 
   <!-- Animated Minimalist Typewriter Header -->
   <a href="https://github.com/bidi7013">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=26&pause=1200&color=FA5D29&center=true&vCenter=true&width=600&height=50&lines=Adam+Zafry+Zaharin;Intelligent+Computing+%26+Systems;CS+Undergrad+%40+USM;Building+Scalable+Architectures" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&pause=1200&color=FA5D29&center=true&vCenter=true&width=620&height=55&lines=Adam+Zafry+Zaharin;Intelligent+Computing+%26+Systems;CS+Undergrad+%40+USM;Building+Scalable+Architectures" alt="Typing SVG" />
   </a>
 
   <p>
@@ -11,38 +11,27 @@
     <img src="https://img.shields.io/badge/USM_CS_Honours-00B894?style=flat-square" alt="USM CS" />
   </p>
 
+  <p>
+    <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:adamzafryzaharin@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <img src="https://img.shields.io/badge/Location-Malaysia-502BD8?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
+  </p>
+
 </div>
 
-<!-- Compact Hero & About Me -->
-<table>
-  <tr>
-    <td width="160" align="center" valign="middle">
-      <img src="./assets/profile.jpg" width="135" alt="Adam Zafry Zaharin" />
-      <br/>
-      <b>Adam Zafry</b><br/>
-      <sub>@bidi7013</sub>
-    </td>
-    <td valign="top">
-      <h3>👨‍💻 About Me</h3>
-      <p>
-        <strong>Computer Science Student</strong> at <strong>Universiti Sains Malaysia (USM)</strong> specializing in <strong>Intelligent Computing, Systems Architecture, and Database Design</strong>. Focused on writing performant, scalable software.
-      </p>
-      <p>
-        <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
-          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-        <a href="mailto:adamzafryzaharin@gmail.com">
-          <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-        </a>
-        <a href="https://github.com/bidi7013/Portfolio_AdamZafryZaharin">
-          <img src="https://img.shields.io/badge/Portfolio-FA5D29?style=flat-square&logo=github&logoColor=white" alt="Portfolio" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<br/>
 
-<!-- Compact Terminal -->
+### 👨‍💻 About Me
+
+I am a **Computer Science Undergraduate** at **Universiti Sains Malaysia (USM)** specializing in **Intelligent Computing, Computer Infrastructure, and System Architecture**. My work focuses on building robust backend systems, relational database architectures, and data-driven analytical engines with clean, performant code.
+
+<br/>
+
+<!-- Interactive Dark Terminal Window -->
 <details open>
 <summary>🔴 🟡 🟢 <b>adam@usm:~$ cat profile.json</b></summary>
 
@@ -51,8 +40,13 @@
   "developer": "Adam Zafry Zaharin",
   "institution": "Universiti Sains Malaysia (USM)",
   "specialization": "Intelligent Computing & Infrastructure",
-  "languages": ["C++", "SQL", "Python", "JavaScript", "TypeScript"],
-  "frameworks_tools": ["React.js", "Tailwind CSS", "REST APIs", "Git", "Docker"],
+  "core_languages": ["C++", "SQL", "Python", "JavaScript", "TypeScript"],
+  "frameworks_tools": ["React.js", "Tailwind CSS", "RESTful APIs", "Git", "Docker"],
+  "focus_areas": [
+    "Modular System Architecture & Database Normalization",
+    "High-Performance Algorithms & Data Structures",
+    "Natural Language Processing & Analytical Modeling"
+  ],
   "motto": "Turning coffee and curiosity into working code ☕💻"
 }
 ```
@@ -61,33 +55,58 @@
 
 ---
 
-### ⚡ Featured Projects
+### ⚡ Technical Projects & Systems
+> *Click on any project below to inspect detailed architecture, implementation mechanics, and data models.*
 
 <details open>
-<summary><b>🌐 EduLink — Student Analytics System</b> &nbsp; <code>React.js</code> <code>SQL</code> <code>Tailwind</code></summary>
+<summary><b>🌐 EduLink — Student Analytics & Wellbeing System</b> &nbsp; <code>React.js</code> <code>SQL</code> <code>Tailwind CSS</code> <code>JavaScript</code></summary>
 
-> **Unified academic progress & wellbeing analytics platform** with real-time grade tracking and structured SQL schemas.
-- 📊 Real-time academic trajectory visualizers and counselor feedback module.
-- 🗄️ Normalized relational SQL database handling student records.
-- 🔗 **Repo:** [Portfolio_AdamZafryZaharin](https://github.com/bidi7013/Portfolio_AdamZafryZaharin)
+<br/>
 
-</details>
+#### 📌 Overview & Problem Statement
+EduLink is a unified single-page web system engineered to resolve fragmented academic monitoring across university departments. It consolidates student academic check-ins, multi-semester grade trajectory analytics, and counselor wellbeing feedback into a centralized real-time dashboard.
 
-<details>
-<summary><b>⚡ Automated Evaluation & Scoring System</b> &nbsp; <code>C++</code> <code>Python</code> <code>SQL</code></summary>
-
-> **Automated program evaluation engine** built for live university event scoring at USM.
-- 🏎️ Fast C++ algorithms for multi-criteria judge score computation.
-- 🎯 Eliminates manual latency with automated aggregation models.
+#### ⚙️ Technical Architecture & Key Highlights
+- **Single-Page Reactive Architecture:** Built with modular React.js component trees, leveraging optimized state handling for seamless client-side filtering and visualizers.
+- **Relational SQL Database Design:** Engineered normalized relational schemas (3NF) ensuring data integrity across student demographic telemetry, semester course credits, and longitudinal GPA trends.
+- **Visual Analytics Pipeline:** Formulated client-side charting modules to plot real-time trajectory curves, identifying students in need of academic advisory interventions.
+- **Responsive UI/UX:** Styled with Tailwind CSS to provide accessible, low-latency navigation across mobile and desktop interfaces.
 
 </details>
 
-<details>
-<summary><b>🤖 Academic Sentiment Processing Engine</b> &nbsp; <code>Python</code> <code>NLP</code> <code>REST API</code></summary>
+<br/>
 
-> **NLP research utility** categorizing qualitative university feedback into structured sentiment metrics.
-- 📑 Tokenization pipelines evaluating student feedback sentiment.
-- 🔌 Lightweight REST API endpoints for downstream data consumption.
+<details>
+<summary><b>⚡ Automated Evaluation & Scoring System</b> &nbsp; <code>C++</code> <code>Python</code> <code>SQL</code> <code>System Design</code></summary>
+
+<br/>
+
+#### 📌 Overview & Problem Statement
+An automated program evaluation and scoring engine engineered for large-scale campus events and competitive judging at Universiti Sains Malaysia (USM). It replaces error-prone manual spreadsheets with an instant, multi-criteria algorithmic evaluation workflow.
+
+#### ⚙️ Technical Architecture & Key Highlights
+- **High-Throughput Scoring Algorithms:** Implemented computational algorithms in C++ for real-time aggregation, weighted normalization, and ranked leaderboard sorting.
+- **Automated Score Aggregation Pipeline:** Designed statistical models to calculate weighted judge scoring matrices dynamically, instantly outputting finalized standings.
+- **Data Persistence & Audit Logging:** Backed by structured SQL schemas to log historical score entries, timestamped judge submissions, and prevent score tampering.
+- **Reliability & Low Latency:** Optimized data structures to eliminate computation bottlenecks during live campus-wide ceremonies.
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>🤖 Academic Sentiment Processing Engine</b> &nbsp; <code>Python</code> <code>NLP Pipelines</code> <code>SQL</code> <code>REST API</code></summary>
+
+<br/>
+
+#### 📌 Overview & Problem Statement
+A natural language processing utility engineered to analyze and quantify thousands of unstructured qualitative feedback entries from university course evaluations into structured sentiment intelligence.
+
+#### ⚙️ Technical Architecture & Key Highlights
+- **NLP Preprocessing & Tokenization:** Developed automated text cleaning pipelines incorporating custom stopwords filtering, lemmatization, and n-gram tokenization.
+- **Analytical Sentiment Categorization:** Integrated scoring models to categorize feedback into positive, neutral, or constructive critique vectors with confidence metrics.
+- **Data Modeling & Storage:** Structured output metrics inside relational tables mapped against course IDs, instructor metrics, and academic departments.
+- **RESTful API Service:** Exposed lightweight JSON endpoints for integration into administrative reporting dashboards.
 
 </details>
 
@@ -97,11 +116,11 @@
 
 <div align="center">
 
-| Area | Technologies |
+| Domain | Core Technologies & Tools |
 | :--- | :--- |
-| **Languages & Core** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="24" /> |
+| **Languages & Systems** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="24" /> |
 | **Web & Frameworks** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" height="24" /> |
-| **Databases & Tools** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode,postman&theme=dark" height="24" /> |
+| **Databases & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode,postman&theme=dark" height="24" /> |
 
 </div>
 
@@ -128,7 +147,7 @@
     <td width="40" align="center">🏆</td>
     <td>
       <b>Sekolah Dato' Abdul Razak (SDAR)</b> &nbsp; <img src="https://img.shields.io/badge/SPM-Straight_9A's-502BD8?style=flat-square" /><br/>
-      <sub>Sijil Pelajaran Malaysia (National Residential School) • <code>2017 — 2021</code></sub>
+      <sub>Sijil Pelajaran Malaysia (Premier National Residential School) • <code>2017 — 2021</code></sub>
     </td>
   </tr>
 </table>
