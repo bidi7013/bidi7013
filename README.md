@@ -32,7 +32,7 @@ I am a **Computer Science Undergraduate** at **Universiti Sains Malaysia (USM)**
 <br/>
 
 <!-- Interactive Dark Terminal Window -->
-<details open>
+<details>
 <summary>🔴 🟡 🟢 <b>adam@usm:~$ cat profile.json</b></summary>
 
 ```json
@@ -61,7 +61,7 @@ I am a **Computer Science Undergraduate** at **Universiti Sains Malaysia (USM)**
 ### ⚡ Technical Projects & Systems
 > *Click on any project below to inspect detailed architecture, implementation mechanics, and data models.*
 
-<details open>
+<details>
 <summary><b>🌐 EduLink — Student Analytics & Wellbeing System</b> &nbsp; <code>React.js</code> <code>SQL</code> <code>Tailwind CSS</code> <code>JavaScript</code></summary>
 
 <br/>
