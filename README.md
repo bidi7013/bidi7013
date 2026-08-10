@@ -1,174 +1,208 @@
 <div align="center">
-  <!-- Dynamic Gradient Wave Banner matching Portfolio Flame (#FA5D29) & Indigo (#502BD8) Theme -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FA5D29,502BD8&height=230&section=header&text=Adam%20Zafry%20Zaharin&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CS%20Undergraduate%20@%20USM%20%7C%20Intelligent%20Computing%20%26%20Systems&descAlignY=58&descAlign=50" width="100%" />
 
-  <!-- Specialization Badges from Portfolio -->
-  <p>
-    <img src="https://img.shields.io/badge/⚡_Intelligent_Computing-FA5D29?style=for-the-badge&labelColor=1a1a24" alt="Intelligent Computing" />
-    <img src="https://img.shields.io/badge/🛡️_Computer_Infrastructure-502BD8?style=for-the-badge&labelColor=1a1a24" alt="Computer Infrastructure" />
-    <img src="https://img.shields.io/badge/🎓_USM_CS_Honours-00B894?style=for-the-badge&labelColor=1a1a24" alt="USM CS" />
+  <!-- Minimalist Typewriter Header -->
+  <a href="https://github.com/bidi7013">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&pause=1200&color=FA5D29&center=true&vCenter=true&width=620&height=60&lines=Hi%2C+I'm+Adam+Zafry+Zaharin;Intelligent+Computing+%26+Systems;CS+Undergrad+%40+USM;Building+Scalable+Software+Architectures" alt="Typing SVG" />
+  </a>
+
+  <p align="center">
+    <code>Software Developer</code> • <code>System Architecture</code> • <code>Cybersecurity</code>
   </p>
 
-  <!-- Connect Links -->
-  <p>
+  <!-- Clean Minimalist Social Pills -->
+  <p align="center">
     <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
-      <img src="https://img.shields.io/badge/LinkedIn-Adam%20Zafry-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:adamzafryzaharin@gmail.com">
-      <img src="https://img.shields.io/badge/Email-adamzafryzaharin%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://github.com/bidi7013">
-      <img src="https://img.shields.io/badge/GitHub-bidi7013-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <a href="https://github.com/bidi7013/Portfolio_AdamZafryZaharin">
+      <img src="https://img.shields.io/badge/Portfolio_Source-FA5D29?style=flat&logo=react&logoColor=white" alt="Portfolio" />
     </a>
-    <img src="https://img.shields.io/badge/Location-Malaysia-FA5D29?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
+    <img src="https://img.shields.io/badge/USM-Penang%2C%20MY-502BD8?style=flat&logo=google-maps&logoColor=white" alt="Location" />
   </p>
-</div>
 
----
-
-### 👨‍💻 About Me
-
-```yaml
-identity:
-  name: Adam Zafry Zaharin
-  education: Bachelor of Computer Science (Hons) in Intelligent Computing
-  institution: Universiti Sains Malaysia (USM)
-  focus_areas:
-    - Intelligent Computing & NLP
-    - Computer Infrastructure & System Architecture
-    - Cybersecurity & Secure Programming
-    - Full-Stack & Database Systems
-  leadership:
-    - Logistics Lead @ Pembimbing Program Siswa Lestari (PPSL) Induk
-    - Vice President I @ Majlis Penghuni Desasiswa Indah Kembara (MPDIK)
-```
-
-- 🎓 **Undergraduate** at **Universiti Sains Malaysia (USM)** specializing in **Intelligent Computing & Infrastructure**.
-- 💡 Passionate about building robust software architectures, high-performance algorithms, and data-driven systems.
-- 🏛️ Active campus leader with extensive executive experience driving high-impact events and council operations.
-- ⚡ Strong foundation in **C++**, **SQL**, **Python**, **JavaScript/React**, and system design principles.
-
----
-
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌐 <a href="https://github.com/bidi7013/Portfolio_AdamZafryZaharin">EduLink Student Analytics System</a></h4>
-      <p>A unified single-page web dashboard engineered for tracking student academic progress, grade trajectory analytics, and counselor wellbeing feedback.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </p>
-      <ul>
-        <li>Modular React interface with real-time academic visualizers.</li>
-        <li>Normalized relational SQL schemas for student tracking.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/bidi7013">Automated Evaluation & Scoring System</a></h4>
-      <p>An automated program scoring and evaluation engine built for university event management and multi-criteria judge evaluation at USM.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/System_Design-502BD8?style=flat-square" />
-      </p>
-      <ul>
-        <li>High-speed C++ multi-criteria scoring algorithms.</li>
-        <li>Automated score aggregation eliminating manual computation latency.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>🤖 <a href="https://github.com/bidi7013">Academic Sentiment Processing Engine</a></h4>
-      <p>A natural language processing pipeline designed to categorize qualitative feedback from university course evaluations into structured sentiment metrics.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python_NLP-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Data_Analytics-00B894?style=flat-square" />
-        <img src="https://img.shields.io/badge/REST_API-FA5D29?style=flat-square" />
-        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white" />
-      </p>
-      <ul>
-        <li>Tokenization & NLP pipelines for sentiment classification.</li>
-        <li>Lightweight REST endpoints delivering analytical data models.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🛠️ Technical Toolkit
-
-<div align="center">
-  <!-- Languages -->
-  <p><strong>Languages & Core Systems</strong></p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" />
-  </a>
-
-  <!-- Frameworks & Data -->
-  <p><strong>Frameworks, Databases & Tools</strong></p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,postgres,mysql,git,github,vscode,postman&theme=dark" />
-  </a>
-</div>
-
----
-
-### 🏛️ Leadership & Campus Impact
-
-| Role | Organization | Period |
-| :--- | :--- | :--- |
-| **Logistics Lead** | Pembimbing Program Siswa Lestari (PPSL Induk), USM | `2024 — 2026` |
-| **Vice President I** | Majlis Penghuni Desasiswa Indah Kembara (MPDIK), USM | `2024 — 2025` |
-| **Protocol & Activity EXCO** | Majlis Penghuni Desasiswa Indah Kembara (MPDIK), USM | `2023 — 2024` |
-| **Community Engagement & Marketing EXCO** | Computer Science Society (CSS), USM | `2023 — 2024` |
-| **Economics & Entrepreneurship EXCO** | Persatuan Kebajikan Islam Malaysia (PERKIM), USM | `2023 — 2024` |
-
----
-
-### 🎓 Academic Background
-
-- 🏛️ **Universiti Sains Malaysia (USM)** — *Bachelor of Computer Science with Honours (Intelligent Computing)* `[2023 — Present]`
-- 🏫 **Kolej MARA Kuala Nerang (KMKN)** — *Foundation in Engineering & Technology* `[CGPA: 3.98]` `[2022 — 2023]`
-- 🏆 **Sekolah Dato' Abdul Razak (SDAR)** — *Sijil Pelajaran Malaysia (SPM)* `[Straight 9A's]` `[2017 — 2021]`
-
----
-
-### 📊 GitHub Activity & Statistics
-
-<div align="center">
-  <!-- Custom-themed GitHub Stats matching #FA5D29 Flame & #502BD8 Indigo Palette -->
-  <img src="https://github-readme-stats.vercel.app/api?username=bidi7013&show_icons=true&title_color=FA5D29&icon_color=502BD8&text_color=cbd5e1&bg_color=0f111a&border_color=FA5D29&hide_border=false&count_private=true" alt="Adam's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidi7013&layout=compact&title_color=FA5D29&text_color=cbd5e1&bg_color=0f111a&border_color=502BD8&hide_border=false" alt="Top Languages" width="46%" />
-</div>
-
-<div align="center">
-  <br/>
-  <!-- Streak Stats Card matching flame theme -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bidi7013&theme=dark&background=0f111a&border=FA5D29&stroke=502BD8&ring=FA5D29&fire=FA5D29&currStreakLabel=FA5D29&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub Streak" width="95%" />
-</div>
-
----
-
-<div align="center">
-  <p>⚡ <em>"Turning coffee and curiosity into working code."</em> ☕💻</p>
-  <a href="mailto:adamzafryzaharin@gmail.com">
-    <img src="https://img.shields.io/badge/Contact_Me-Get_in_Touch-FA5D29?style=for-the-badge&logo=mailgun&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-502BD8?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
 </div>
 
 <br/>
 
+<!-- Interactive Dark Terminal Window -->
+```zsh
+adam@usm:~$ cat profile.json
+```
+```json
+{
+  "name": "Adam Zafry Zaharin",
+  "status": "Undergraduate @ Universiti Sains Malaysia (USM)",
+  "major": "Bachelor of Computer Science (Hons) in Intelligent Computing",
+  "domains": [
+    "Intelligent Computing & NLP",
+    "Computer Infrastructure & System Design",
+    "Cybersecurity & Scalable Backends"
+  ],
+  "core_stack": ["C++", "SQL", "Python", "JavaScript", "React.js", "Tailwind CSS"],
+  "quote": "Turning coffee and curiosity into working code ☕💻"
+}
+```
+
+---
+
+### ⚡ Interactive Projects Showcase
+> *Click on any project below to toggle technical architecture and highlights.*
+
+<details open>
+<summary><b>🌐 EduLink — Student Analytics System</b> <code>Web & Database Systems</code></summary>
+<br/>
+
+> **Unified academic progress & wellbeing analytics platform** designed with single-page architecture and structured relational SQL schemas.
+
+- **Stack:** `React.js` `Tailwind CSS` `SQL` `JavaScript`
+- **Key Features:**
+  - 📊 Real-time grade trajectory visualizers and student check-in dashboards.
+  - 🗄️ Normalized SQL schemas handling student telemetry & counselor feedback.
+  - ⚡ Optimized component state management for seamless navigation across devices.
+- **Repository:** [Portfolio_AdamZafryZaharin](https://github.com/bidi7013/Portfolio_AdamZafryZaharin)
+
+</details>
+
+<details>
+<summary><b>⚡ Automated Evaluation & Scoring System</b> <code>Systems & Algorithms</code></summary>
+<br/>
+
+> **Automated program scoring and evaluation system** built for live university event management and multi-criteria judge evaluation at USM.
+
+- **Stack:** `C++` `Python` `SQL` `System Design`
+- **Key Features:**
+  - 🏎️ Fast C++ algorithms for real-time score computation across diverse evaluation criteria.
+  - 🎯 Automated aggregation models eliminating manual calculation delays.
+  - 🛡️ Battle-tested for high-stakes campus event scoring reliability.
+
+</details>
+
+<details>
+<summary><b>🤖 Academic Sentiment Processing Engine</b> <code>Intelligent Computing & NLP</code></summary>
+<br/>
+
+> **Natural Language Processing research utility** for categorizing qualitative course evaluations into structured sentiment metrics.
+
+- **Stack:** `Python` `NLP Pipelines` `SQL` `REST API`
+- **Key Features:**
+  - 📑 Tokenization and analytical data models tailored for student feedback datasets.
+  - 📈 Automated sentiment scoring calibrated against human analytical baselines.
+  - 🔌 Lightweight REST API endpoints for downstream metric integration.
+
+</details>
+
+---
+
+### 🛠️ Tech Stack & Capabilities
+
 <div align="center">
-  <sub>Portfolio Theme Integrated for <a href="https://github.com/bidi7013">@bidi7013</a></sub>
+
+| Domain | Technologies & Frameworks |
+| :--- | :--- |
+| **Languages & Core** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="28" /> |
+| **Frameworks & UI** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" height="28" /> |
+| **Database & Tools** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode,postman&theme=dark" height="28" /> |
+
+</div>
+
+<details>
+<summary><b>🔍 View Detailed Skills Matrix</b></summary>
+<br/>
+
+- **C++:** Proficient in algorithms, data structures, and memory-safe design.
+- **SQL:** Relational database architecture, queries, indexing, and schema normalization.
+- **Python:** Data processing, analytics pipelines, and NLP models.
+- **JavaScript (ES6+) & React:** Component-driven web systems, responsive UI/UX with Tailwind CSS.
+- **Infrastructure & Systems:** Computer systems architecture, network fundamentals, and cybersecurity concepts.
+
+</details>
+
+---
+
+### 🏛️ Leadership & Campus Impact
+> *Executive experience driving large-scale student council operations and university logistics.*
+
+<details open>
+<summary><b>🎓 Pembimbing Program Siswa Lestari (PPSL Induk) — Logistics Lead</b> <code>2024 — 2026</code></summary>
+<br/>
+
+- Appointed as **Logistics Lead** for *Mingguan Siswa Lestari (MSL)* orientation across USM.
+- Directed logistics operations for *Malam Variasiswa* across all Desasiswa student residential colleges.
+- Managed national student delegation logistics for the *Festival of Ideas (FOI)* in Putrajaya.
+
+</details>
+
+<details>
+<summary><b>🏛️ Majlis Penghuni Desasiswa Indah Kembara (MPDIK) — Vice President I</b> <code>2024 — 2025</code></summary>
+<br/>
+
+- Led strategic council planning, operational workflows, and student welfare initiatives.
+- Supervised executive committees to execute large-scale community and sports events.
+- Served as **Protocol and Activity Management EXCO** `[2023 — 2024]`, ensuring formal ceremony adherence.
+
+</details>
+
+<details>
+<summary><b>💻 Computer Science Society (CSS) & PERKIM USM — EXCO</b> <code>2023 — 2024</code></summary>
+<br/>
+
+- **Community Engagement & Marketing EXCO (CSS):** Spearheaded outreach campaigns boosting student participation in CS society events.
+- **Economics & Entrepreneurship EXCO (PERKIM):** Championed business initiatives and practical collaborative workshops.
+
+</details>
+
+---
+
+### 🎓 Education & Credentials
+
+```
+┌── Universiti Sains Malaysia (USM) ──────────────────────────────────────────┐
+│   Bachelor of Computer Science with Honours (Intelligent Computing)         │
+│   Period: 2023 — Present                                                    │
+└── Kolej MARA Kuala Nerang (KMKN) ───────────────────────────────────────────┘
+│   Foundation in Engineering and Technology • CGPA: 3.98                     │
+│   Period: 2022 — 2023                                                       │
+└── Sekolah Dato' Abdul Razak (SDAR) ─────────────────────────────────────────┘
+    Sijil Pelajaran Malaysia (SPM) • Straight 9A's                            │
+    Period: 2017 — 2021                                                       │
+───────────────────────────────────────────────────────────────────────────────
+```
+
+---
+
+### 📊 GitHub Activity & Metrics
+
+<div align="center">
+  <!-- Minimalist Dark Mode Cards with Flame Accent #FA5D29 -->
+  <img src="https://github-readme-stats.vercel.app/api?username=bidi7013&show_icons=true&title_color=FA5D29&icon_color=502BD8&text_color=cbd5e1&bg_color=0b0f19&border_color=1f293d&hide_border=false&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidi7013&layout=compact&title_color=FA5D29&text_color=cbd5e1&bg_color=0b0f19&border_color=1f293d&hide_border=false" alt="Top Languages" width="46%" />
+</div>
+
+<div align="center">
+  <br/>
+  <!-- Streak Tracker -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bidi7013&theme=dark&background=0b0f19&border=1f293d&stroke=502BD8&ring=FA5D29&fire=FA5D29&currStreakLabel=FA5D29&sideLabels=cbd5e1&dates=94a3b8" alt="Streak Stats" width="95%" />
+</div>
+
+---
+
+<div align="center">
+
+  ### 📬 Get in Touch
+
+  Have a question or want to collaborate? Feel free to reach out!
+
+  <a href="mailto:adamzafryzaharin@gmail.com">
+    <img src="https://img.shields.io/badge/Send_Email-FA5D29?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <br/><br/>
+  <sub>Designed with a minimalist dark aesthetic • Inspired by <a href="https://github.com/bidi7013/Portfolio_AdamZafryZaharin">Portfolio_AdamZafryZaharin</a></sub>
+
 </div>
