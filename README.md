@@ -12,7 +12,7 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
+    <a href="https://www.linkedin.com/in/adamzafryzaharin-352492243/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:adamzafryzaharin@gmail.com">
@@ -40,8 +40,11 @@ I am a **Computer Science Undergraduate** at **Universiti Sains Malaysia (USM)**
   "developer": "Adam Zafry Zaharin",
   "institution": "Universiti Sains Malaysia (USM)",
   "specialization": "Intelligent Computing & Infrastructure",
+  "contact": {
+    "email": "adamzafryzaharin@gmail.com",
+    "linkedin": "https://linkedin.com/in/adamzafryzaharin-352492243/"
+  },
   "core_languages": ["C++", "SQL", "Python", "JavaScript", "TypeScript"],
-  "frameworks_tools": ["React.js", "Tailwind CSS", "RESTful APIs", "Git", "Docker"],
   "focus_areas": [
     "Modular System Architecture & Database Normalization",
     "High-Performance Algorithms & Data Structures",
@@ -114,15 +117,43 @@ A natural language processing utility engineered to analyze and quantify thousan
 
 ### 🛠️ Technical Toolkit
 
-<div align="center">
-
-| Domain | Core Technologies & Tools |
-| :--- | :--- |
-| **Languages & Systems** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,html,css&theme=dark" height="24" /> |
-| **Web & Frameworks** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" height="24" /> |
-| **Databases & DevOps** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode,postman&theme=dark" height="24" /> |
-
-</div>
+<table>
+  <tr>
+    <td width="22%"><b>Languages & Core</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frameworks & Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/REST_APIs-FA5D29?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data & DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -171,10 +202,10 @@ A natural language processing utility engineered to analyze and quantify thousan
 <div align="center">
 
   <a href="mailto:adamzafryzaharin@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-FA5D29?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-FA5D29?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/adamzafryzaharin3452492243">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/adamzafryzaharin-352492243/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
   <br/><br/>
